@@ -1,8 +1,8 @@
 {
-    "versionCode":  4,
-    "versionName":  "2.2",
-    "url":  "https://inn-1217.github.io/ledger-app-update/ledger-4.apk",
-    "note":  "自更新通道正式启用，本次为覆盖升级验证版本（功能与 2.1 相同）",
+    "versionCode":  5,
+    "versionName":  "2.3",
+    "url":  "https://inn-1217.github.io/ledger-app-update/ledger-5.apk",
+    "note":  "其他支出新增「奶茶饮料」子类，奶茶、咖啡、果汁这类零散饮品单独归类统计",
     "size":  66404,
-    "sha256":  "c5dc42c5487e0dc419196ca802e6c3339b3402bd9eaecdba79261e9c379e7de9"
+    "sha256":  "e7f4bb6b1e3f6ba97dc5b587b92e70962310c410ff39634155a339db47e780df"
 }
