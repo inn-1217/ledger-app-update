@@ -1,0 +1,8 @@
+{
+    "versionCode":  3,
+    "versionName":  "2.1",
+    "url":  "https://inn-1217.github.io/ledger-app-update/ledger.apk",
+    "note":  "修复更新清单带 BOM 时无法解析的问题；优化记账体验",
+    "size":  66404,
+    "sha256":  "d12aa0031e3ff7c5d76ac870279c3f2953b914d2e183112543312083c8114f12"
+}
